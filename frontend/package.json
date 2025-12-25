@@ -1,0 +1,37 @@
+{
+  "name": "network-dashboard-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Network Traffic Analysis Dashboard",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'This is a static frontend served by Flask backend'",
+    "dev": "echo 'No dev server - use Flask backend'",
+    "build": "echo 'No build process - static files served directly'",
+    "lint": "echo 'No linter configured'"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5"
+  },
+  "keywords": [
+    "dashboard",
+    "network",
+    "traffic",
+    "monitoring",
+    "chart.js",
+    "analytics"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": ""
+}

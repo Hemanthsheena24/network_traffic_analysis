@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Network Traffic Analysis Dashboard
 
 A simple, educational network traffic monitoring dashboard using Flask and vanilla JavaScript.
@@ -164,3 +165,6 @@ This project is perfect for:
 
 
 # cd "c:\Users\Karnika Chinmayi\Desktop\newp2\network-dashboard\backend" ; .\venv\Scripts\activate ; python app.py
+=======
+# network_traffic_analysis
+>>>>>>> 150a231df7c4ae5f183a8acbeb9b99bf1084bb1e
